@@ -1,6 +1,6 @@
 cask "screepy" do
-  version "0.1.0"
-  sha256 "d71dca58a1e0f6dd078858118ef2debe54bcecaa6f1f82b586296decc01a27b7"
+  version "0.1.1"
+  sha256 "d3f365a69b0026fb5e78419791e5f23181209e375aa2952641ee6b6349876337"
 
   url "https://github.com/erencanucarr/screepy-mac/releases/download/v#{version}/Screepy-#{version}-arm64.zip"
   name "Screepy"
